@@ -1,6 +1,5 @@
 class Solution:
     def findRestaurant(self, list1: list[str], list2: list[str]) -> list[str]:
-        list3=list1.copy()
         l1=set(list1)
         l2=set(list2)
         l4=l1&l2
