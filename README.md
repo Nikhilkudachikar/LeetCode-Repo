@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0409-longest-palindrome](https://github.com/Nikhilkudachikar/LeetCode-Repo/tree/master/0409-longest-palindrome) |
 | [0500-keyboard-row](https://github.com/Nikhilkudachikar/LeetCode-Repo/tree/master/0500-keyboard-row) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/Nikhilkudachikar/LeetCode-Repo/tree/master/0599-minimum-index-sum-of-two-lists) |
+| [0771-jewels-and-stones](https://github.com/Nikhilkudachikar/LeetCode-Repo/tree/master/0771-jewels-and-stones) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Nikhilkudachikar/LeetCode-Repo/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Math
 |  |
@@ -64,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0599-minimum-index-sum-of-two-lists](https://github.com/Nikhilkudachikar/LeetCode-Repo/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0657-robot-return-to-origin](https://github.com/Nikhilkudachikar/LeetCode-Repo/tree/master/0657-robot-return-to-origin) |
 | [0709-to-lower-case](https://github.com/Nikhilkudachikar/LeetCode-Repo/tree/master/0709-to-lower-case) |
+| [0771-jewels-and-stones](https://github.com/Nikhilkudachikar/LeetCode-Repo/tree/master/0771-jewels-and-stones) |
 ## Simulation
 |  |
 | ------- |
