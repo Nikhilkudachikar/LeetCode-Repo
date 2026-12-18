@@ -8,7 +8,6 @@ class Solution:
             for ch in i:
                 e+=index[ch]
             w.add(e)
-        #w1=set(w)
         w1=list(w)
         return len(w1)
 
