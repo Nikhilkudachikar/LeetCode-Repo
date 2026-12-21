@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0804-unique-morse-code-words](https://github.com/Nikhilkudachikar/LeetCode-Repo/tree/master/0804-unique-morse-code-words) |
 | [0806-number-of-lines-to-write-string](https://github.com/Nikhilkudachikar/LeetCode-Repo/tree/master/0806-number-of-lines-to-write-string) |
 | [0819-most-common-word](https://github.com/Nikhilkudachikar/LeetCode-Repo/tree/master/0819-most-common-word) |
+| [0821-shortest-distance-to-a-character](https://github.com/Nikhilkudachikar/LeetCode-Repo/tree/master/0821-shortest-distance-to-a-character) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Nikhilkudachikar/LeetCode-Repo/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/Nikhilkudachikar/LeetCode-Repo/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 ## Hash Table
@@ -75,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0804-unique-morse-code-words](https://github.com/Nikhilkudachikar/LeetCode-Repo/tree/master/0804-unique-morse-code-words) |
 | [0806-number-of-lines-to-write-string](https://github.com/Nikhilkudachikar/LeetCode-Repo/tree/master/0806-number-of-lines-to-write-string) |
 | [0819-most-common-word](https://github.com/Nikhilkudachikar/LeetCode-Repo/tree/master/0819-most-common-word) |
+| [0821-shortest-distance-to-a-character](https://github.com/Nikhilkudachikar/LeetCode-Repo/tree/master/0821-shortest-distance-to-a-character) |
 ## Simulation
 |  |
 | ------- |
@@ -104,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/Nikhilkudachikar/LeetCode-Repo/tree/master/0392-is-subsequence) |
 | [0541-reverse-string-ii](https://github.com/Nikhilkudachikar/LeetCode-Repo/tree/master/0541-reverse-string-ii) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Nikhilkudachikar/LeetCode-Repo/tree/master/0557-reverse-words-in-a-string-iii) |
+| [0821-shortest-distance-to-a-character](https://github.com/Nikhilkudachikar/LeetCode-Repo/tree/master/0821-shortest-distance-to-a-character) |
 ## String Matching
 |  |
 | ------- |
