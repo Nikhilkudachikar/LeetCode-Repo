@@ -9,7 +9,5 @@ class Solution:
                 x+=1
                 c=0
             c+=c1
-            y=c
-            
-        return [x+1,y]
+        return [x+1,c]
             
