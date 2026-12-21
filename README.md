@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0599-minimum-index-sum-of-two-lists](https://github.com/Nikhilkudachikar/LeetCode-Repo/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0804-unique-morse-code-words](https://github.com/Nikhilkudachikar/LeetCode-Repo/tree/master/0804-unique-morse-code-words) |
 | [0806-number-of-lines-to-write-string](https://github.com/Nikhilkudachikar/LeetCode-Repo/tree/master/0806-number-of-lines-to-write-string) |
+| [0819-most-common-word](https://github.com/Nikhilkudachikar/LeetCode-Repo/tree/master/0819-most-common-word) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Nikhilkudachikar/LeetCode-Repo/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/Nikhilkudachikar/LeetCode-Repo/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 ## Hash Table
@@ -29,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0599-minimum-index-sum-of-two-lists](https://github.com/Nikhilkudachikar/LeetCode-Repo/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0771-jewels-and-stones](https://github.com/Nikhilkudachikar/LeetCode-Repo/tree/master/0771-jewels-and-stones) |
 | [0804-unique-morse-code-words](https://github.com/Nikhilkudachikar/LeetCode-Repo/tree/master/0804-unique-morse-code-words) |
+| [0819-most-common-word](https://github.com/Nikhilkudachikar/LeetCode-Repo/tree/master/0819-most-common-word) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Nikhilkudachikar/LeetCode-Repo/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Math
 |  |
@@ -72,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0796-rotate-string](https://github.com/Nikhilkudachikar/LeetCode-Repo/tree/master/0796-rotate-string) |
 | [0804-unique-morse-code-words](https://github.com/Nikhilkudachikar/LeetCode-Repo/tree/master/0804-unique-morse-code-words) |
 | [0806-number-of-lines-to-write-string](https://github.com/Nikhilkudachikar/LeetCode-Repo/tree/master/0806-number-of-lines-to-write-string) |
+| [0819-most-common-word](https://github.com/Nikhilkudachikar/LeetCode-Repo/tree/master/0819-most-common-word) |
 ## Simulation
 |  |
 | ------- |
@@ -89,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0383-ransom-note](https://github.com/Nikhilkudachikar/LeetCode-Repo/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Nikhilkudachikar/LeetCode-Repo/tree/master/0387-first-unique-character-in-a-string) |
+| [0819-most-common-word](https://github.com/Nikhilkudachikar/LeetCode-Repo/tree/master/0819-most-common-word) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Nikhilkudachikar/LeetCode-Repo/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Two Pointers
 |  |
