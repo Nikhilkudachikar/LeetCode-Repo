@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/Nikhilkudachikar/LeetCode-Repo/tree/master/0013-roman-to-integer) |
 | [0067-add-binary](https://github.com/Nikhilkudachikar/LeetCode-Repo/tree/master/0067-add-binary) |
 | [0412-fizz-buzz](https://github.com/Nikhilkudachikar/LeetCode-Repo/tree/master/0412-fizz-buzz) |
+| [0504-base-7](https://github.com/Nikhilkudachikar/LeetCode-Repo/tree/master/0504-base-7) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Nikhilkudachikar/LeetCode-Repo/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/Nikhilkudachikar/LeetCode-Repo/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/Nikhilkudachikar/LeetCode-Repo/tree/master/2520-count-the-digits-that-divide-a-number) |
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0434-number-of-segments-in-a-string](https://github.com/Nikhilkudachikar/LeetCode-Repo/tree/master/0434-number-of-segments-in-a-string) |
 | [0482-license-key-formatting](https://github.com/Nikhilkudachikar/LeetCode-Repo/tree/master/0482-license-key-formatting) |
 | [0500-keyboard-row](https://github.com/Nikhilkudachikar/LeetCode-Repo/tree/master/0500-keyboard-row) |
+| [0504-base-7](https://github.com/Nikhilkudachikar/LeetCode-Repo/tree/master/0504-base-7) |
 | [0541-reverse-string-ii](https://github.com/Nikhilkudachikar/LeetCode-Repo/tree/master/0541-reverse-string-ii) |
 | [0551-student-attendance-record-i](https://github.com/Nikhilkudachikar/LeetCode-Repo/tree/master/0551-student-attendance-record-i) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Nikhilkudachikar/LeetCode-Repo/tree/master/0557-reverse-words-in-a-string-iii) |
